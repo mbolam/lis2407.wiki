@@ -12,5 +12,6 @@ This is an example of what the final project wiki might look like...
 * Sample Records
      * Record 1
      * Record 2
+     * [...]
 * Sample Records Crosswalked to Dublin Core
 
