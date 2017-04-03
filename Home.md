@@ -3,7 +3,7 @@
 This is an example of what the final project wiki might look like...
 
 ## Table of Contents
-* [Our Users]
+* [Our Users](our_users)
 * Schema
 * Schema Considerations
 * Application Profile
