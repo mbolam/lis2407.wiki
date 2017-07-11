@@ -5,7 +5,7 @@ This is an example of what the final project wiki might look like...
 ## Table of Contents
 * [Our Users](Our-Users)
 * [Schema](https://github.com/mbolam/lis2407_2017/blob/master/Example%20Schema/mods-3-6.xsd)
-* Schema Considerations
+* [Schema Considerations](Schema-Considerations)
 * Application Profile
 * Functional Requirements
 * Overview of Controlled Vocabularies and Encoding Schemes
