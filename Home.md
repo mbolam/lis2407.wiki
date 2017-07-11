@@ -4,7 +4,7 @@ This is an example of what the final project wiki might look like...
 
 ## Table of Contents
 * [Our Users](Our-Users)
-* [Schema](lis2407_2017/blob/master/Example%20Schema/mods-3-6.xsd)
+* [Schema](https://github.com/mbolam/lis2407/blob/master/boardgame.xsd)
 * [Schema Considerations](Schema-Considerations)
 * [Testing out a Table](Test-Table)
 * Application Profile
