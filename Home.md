@@ -8,7 +8,7 @@ This is an example of what the final project wiki might look like...
 * [Schema Considerations](Schema-Considerations)
 * [Testing out a Table](Test-Table)
 * Application Profile
-* Another bullet
+* [Another Bullet](Another-Bullet)
 * [Functional Requirements](Functional-Requirements)
 * Overview of Controlled Vocabularies and Encoding Schemes
 * Sample Records
