@@ -1,5 +1,5 @@
 # Welcome to the lis2407_2017 wiki!
-
+## Bunnicula Bites Back
 This is an example of what the final project wiki might look like...
 
 ## Table of Contents
